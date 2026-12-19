@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wakato": {
+      "type": "http",
+      "url": "https://mcp.wakato.io/mcp"
+    }
+  }
+}

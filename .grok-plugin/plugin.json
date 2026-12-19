@@ -1,0 +1,20 @@
+{
+  "name": "wakato",
+  "displayName": "Wakato",
+  "version": "1.0.0",
+  "description": "Run your business from Grok Build: contacts, tables, pages and websites, forms, social posts, your shop and the Wakato Marketplace, through Wakato's MCP server.",
+  "author": {
+    "name": "Wakato",
+    "email": "connect@wakato.io",
+    "url": "https://www.wakato.io"
+  },
+  "homepage": "https://www.wakato.io/developers/connect-ai-apps",
+  "license": "Proprietary",
+  "logo": "logo.png",
+  "keywords": [
+    "wakato",
+    "wakato marketplace",
+    "wakato space",
+    "wakato shop"
+  ]
+}
